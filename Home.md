@@ -15,7 +15,9 @@ Also included in our application are two user types: an editor and administrator
 
 ## Links to Project Documentation
 [Stage II - Project Proposal](https://github.com/TCNJ-degoodj/stage-v-group-9/wiki/Stage-II---Project-Proposal)
+
 [Stage III - Database Model](https://github.com/TCNJ-degoodj/stage-v-group-9/wiki/Stage-III---Database-Model)
+
 [Stage IV - Database Design](https://github.com/TCNJ-degoodj/stage-v-group-9/wiki/Stage-IV---Database-Design)
 
 
